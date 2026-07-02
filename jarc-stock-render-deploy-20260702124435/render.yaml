@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: jarc-stock
+    runtime: node
+    plan: starter
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: ENABLE_LOCAL_HTTPS
+        value: "false"
+      - key: DATA_DIR
+        value: /var/data
+    disk:
+      name: jarc-stock-data
+      mountPath: /var/data
+      sizeGB: 1

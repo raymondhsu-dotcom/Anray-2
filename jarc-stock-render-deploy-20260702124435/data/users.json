@@ -1,0 +1,11 @@
+{
+  "users": [
+    {
+      "username": "admin",
+      "displayName": "Admin",
+      "role": "admin",
+      "active": true,
+      "password": "scrypt:b261d04fa683750ab8253d0c6c855453:971814fb61f8909e9fdc84cff6769041e78b7d8b7a236a97e373d6f573da9b436371a012804fb9cf67a2b7f86dad7d73b24ba38c6b2c94951dd3cff6983613bf"
+    }
+  ]
+}

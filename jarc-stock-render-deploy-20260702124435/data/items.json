@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "barcode": "600100000001",
+      "name": "Oslo two-seater sofa",
+      "category": "Sofas",
+      "location": "Showroom A",
+      "qty": 4
+    },
+    {
+      "barcode": "600100000002",
+      "name": "Milan oak dining table",
+      "category": "Dining",
+      "location": "Warehouse 1",
+      "qty": 2
+    },
+    {
+      "barcode": "600100000003",
+      "name": "Luna bedside pedestal",
+      "category": "Bedroom",
+      "location": "Aisle B3",
+      "qty": 8
+    }
+  ]
+}
